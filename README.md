@@ -12,6 +12,10 @@
   </a>
   <a href="https://in.tradingview.com/u/khushaljain023/" target="_blank">
     <img alt="TradingView" src="https://img.shields.io/badge/TradingView-131722?style=for-the-badge&logo=tradingview&logoColor=white" />
+  </a>
+  <a href="https://dev.to/khushaljain023" target="_blank">
+    <img alt="DEV Community" src="https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" />
+  </a>
 </p>
 
 <!-- Visitor count (optional fallback badge) -->
@@ -113,6 +117,16 @@ DevOps & Tools:
 * **Computer Vision & Automation**: Experimenting with real-time vision pipelines and automated workflows.
 * **Open Source**: Building tools, frameworks, and utility libraries for the global developer ecosystem.
 
+
+---
+
+### ✍️ Writing
+
+Build logs on [dev.to/@khushaljain023](https://dev.to/khushaljain023) - what actually broke, the real numbers, and the limits I did not paper over:
+
+- [No API key, no data vendor: pulling live NSE + BSE option chains in Python](https://dev.to/khushaljain023/no-api-key-no-data-vendor-pulling-live-nse-bse-option-chains-in-python-4fe0) - *Strike & Hedge*
+- [Windows has a free OCR engine. I pointed it at my broker's position grid](https://dev.to/khushaljain023/windows-has-a-free-ocr-engine-i-pointed-it-at-my-brokers-position-grid-2ih1) - *Nifty Desk*
+- [There is no official grammar for Pine Script, so I wrote a small one](https://dev.to/khushaljain023/there-is-no-official-grammar-for-pine-script-so-i-wrote-a-small-one-3eh3) - *PineSprout*
 
 ---
 
