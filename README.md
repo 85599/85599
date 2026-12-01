@@ -39,8 +39,11 @@ I write about what actually broke, the real numbers and the limits, on [dev.to](
 ## 🧰 Tech I use
  
 **Core:** Python · Pandas · Streamlit · Flask · TypeScript · Node.js · React
+
 **Markets and data:** NSE/BSE data · YFinance · TA-Lib · Pine Script · backtesting
+
 **AI:** MCP servers · Ollama (local LLMs) · Groq
+
 **Backend and tools:** MongoDB · Firebase · Docker · Git · Linux · Vercel · Render
  
 ---
