@@ -28,10 +28,7 @@ Trader and FinTech developer from Jaipur. I also teach markets on TradingView.
 ## ✍️ Build logs
  
 I write about what actually broke, the real numbers and the limits, on [dev.to](https://dev.to/khushaljain023):
- 
-- [No API key, no data vendor: pulling live NSE + BSE option chains in Python](https://dev.to/khushaljain023/no-api-key-no-data-vendor-pulling-live-nse-bse-option-chains-in-python-4fe0) (Strike & Hedge)
-- [Windows has a free OCR engine. I pointed it at my broker's position grid](https://dev.to/khushaljain023/windows-has-a-free-ocr-engine-i-pointed-it-at-my-brokers-position-grid-2ih1) (Nifty Desk)
-- [There is no official grammar for Pine Script, so I wrote a small one](https://dev.to/khushaljain023/there-is-no-official-grammar-for-pine-script-so-i-wrote-a-small-one-3eh3) (PineSprout)
+
 ---
  
 ## 🧰 Tech I use
