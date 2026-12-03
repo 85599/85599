@@ -27,7 +27,7 @@ Trader and FinTech developer from Jaipur. I also teach markets on TradingView.
  
 ## ✍️ Build logs
  
-I write about what actually broke, the real numbers and the limits, on [dev.to](https://dev.to/khushaljain023):
+I write about what actually broke, the real numbers and the limits, on [TradingView](https://in.tradingview.com/u/khushaljain023/):
 
 ---
  
