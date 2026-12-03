@@ -1,5 +1,3 @@
-## 🌈 Hey Profile Visitor 👀
-
 # Hi, I'm Khushal Jain 👋
  
 **I build open-source tools for Indian markets** — stock screeners, a Pine Script toolkit and market-data MCP servers.
